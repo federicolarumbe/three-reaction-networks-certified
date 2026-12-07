@@ -1,0 +1,4 @@
+1311 G= 0 a2= 2*t**2/(t + 1)
+1311 Re numerator of l1 (should be 0): 0  denominator: 2304*t**10*(t**2 + 2*t + 2)*(2*t**2 + t + 1)/(t + 1)**7
+2844 G= 0 a2= 8*t**2/(t + 1)
+2844 Re numerator of l1 (should be 0): 0  denominator: 37748736*t**10*(t**2 + 2*t + 2)*(2*t**2 + t + 1)/(t + 1)**7

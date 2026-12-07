@@ -1,0 +1,10 @@
+11
+  ('Hopf', None) 736
+  ('other', 'FB') 355
+  ('other', 'R1') 8351
+  ('other', 'T10') 465
+  ('other', 'T9') 484
+  ('saddle', 'R1') 2592
+  ('saddle', 'T10') 172
+  ('saddle', None) 1388
+uncovered other/degenerate: 0 []

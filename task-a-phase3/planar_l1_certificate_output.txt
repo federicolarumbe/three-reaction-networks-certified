@@ -1,0 +1,11 @@
+r* = c1*s*(-2*c3 + s)/((-c3 + s)*(-d3 + s))
+== case 9(a)  trace at r*: 0  det: c1**2*s**3*(-2*c3 + s)*(c3 - d3)/((-c3 + s)**2*(-d3 + s))
+ l1 = -c1*(-4*c3**2*d3 + 3*c3*d3*s + c3*s**2 - d3*s**2)/(8*s*(-d3 + s))
+9(b) r* = c1*s*(-2*c3 + s)/(-c3 + s)
+== case 9(b)  trace at r*: 0  det: c1**2*s**3*(-2*c3 + s)/(-c3 + s)**2
+ l1 = -c1*(4*c3**2 - 3*c3*s + s**2)/(8*s)
+9(c) r* = -c1*s/(delta*s - 1)
+== case 9(c)  trace at r*: 0  det: -c1**2*s**2/(delta*s - 1)
+ l1 = c1*s/(8*(delta*s - 1))
+10 r* = (a**2*c1 - c3)/a**2
+== case 10 l1 = -c3/(4*a)

@@ -1,0 +1,9 @@
+# Tested with Python 3.13 and these versions (December 2026).
+sympy==1.14.0
+mpmath==1.3.0
+numpy==2.5.3
+scipy==1.18.1
+# Optional: only the certificate *search* scripts in task-a-phase2/code
+# (age.py, sdp2.py, ranges.py, tight.py, g2search.py) need cvxpy.
+# No checker needs it.
+# cvxpy

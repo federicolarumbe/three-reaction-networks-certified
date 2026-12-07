@@ -1,0 +1,4 @@
+scaled u'= u**2 - u*v + v   v'= kappa2*u*(2*u - v)/kappa1  with c=kappa2/kappa1 = kappa2/kappa1
+E (0<c<4/3) = (12*c*u**3 - 12*c*u**2*v - 16*u**3 - u**2*v**2 + 16*u**2*v - 4*v**2)/6
+AM-GM bound ratio rhs/lhs = 16/(3*c - 4)**2  (>=1 iff K0<=4/3)
+E (c>=4/3) = u**2*(-c*v - v**2/6 + 4*v/3) - 2*v**2/3

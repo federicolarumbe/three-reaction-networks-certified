@@ -1,0 +1,7 @@
+rows of M sum to zero: True
+d_X = -v1 a1: True | d_Y = v3 b3: True | d_Z = v1 c1 - v3 c3: True
+m_X = v1 v3 (b3 c1 - b1 c3): True
+m_Y = v1 v3 (a1 c3 - a3 c1): True
+m_Z = -v1 v3 (a1 b3 - a3 b1): True
+m_Z d_Z/(v1 v3) - [ |m_X d_X| + |m_Y d_Y| ]/(v1 v3) == Q: True
+Q + b1 v1 a1 c3 + a3 c1 (v3 - v1 b1) + b1 a3 v3 c3 == 0: True

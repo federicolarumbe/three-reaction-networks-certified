@@ -1,0 +1,9 @@
+=== Family A: c=(1,-1,c3), d=(2,-1,d3) ===
+ case 9 d3= 0  B=v^(-2/r)   u v div(BF)/B = -u*(r*u*v + 4*u**2 - 4*u*v + v**2)
+ case 9 d3= 1  B=v^((-r - 2)/r)   u v div(BF)/B = -u*(2*r*u**2 + 4*u**2 - 4*u*v + v**2 + 2*v)
+ case 10 d3= 0  B=v^(-2/r)   u v div(BF)/B = -u*(r*u*v + 4*u**2 - 4*u*v + v**2)
+ case 10 d3= d3  B=v^(-2/r)   u v div(BF)/B = -u*(2*d3 + r*u*v + 4*u**2 - 4*u*v + v**2)
+=== Family B: c=(c1,-1,c3), d=(d1,0,-1), case 9, assume c3 >= c1/d1 ===
+ u v div(BF)/B = -v*(2*c1*c3*v + c1*r*u - 2*c1*u*v + 2*c3**2*d1*v + c3*d1*r*u - 2*c3*d1*u*v + d1*u**2*v)/(c1 + c3*d1)
+ matches -v^2(2c3-2u+u^2/S) - r u v : True
+ discriminant of 2c3-2u+u^2/S in u: 4-8c3/S = 4*(c1 - c3*d1)/(c1 + c3*d1)  <=0 iff c3 >= c1/d1

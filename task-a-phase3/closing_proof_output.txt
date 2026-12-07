@@ -1,0 +1,35 @@
+=== Source-set census (up to relabeling species) ===
+54 classes; left after L1-L3: ['Z 2Z XY', 'Z 2Y XY', '2Z YZ XY', '2Z YZ 2X']
+=== T2 {Z, 2Y, X+Y} ===
+== T2   sources rows [[0, 0, 1], [0, 2, 0], [1, 1, 0]]
+ G = [[g1, g2, g3], [g4, g5, g6], [g7, g8, g9]]  eliminated [g3, g5, g7]
+ d_X = -g1*v1 - g2*v2
+ d_Y = -2*g4*v1 - g6*v3
+ d_Z = -g8*v2 - g9*v3
+ m_X = v3*(g4*g9*v1 + g6*g8*v2 + g6*g9*v3)
+ m_Y = v2*(g1*g8*v1 + g2*g8*v2 + g2*g9*v3)
+ m_Z = 2*v1*(g1*g4*v1 + g1*g6*v3 + g2*g4*v2)
+F == v1 v3 (3 g9 mZ/(2 v1) - 2 g1 g8 v2 - 2 g2 g4 g9 v2): True
+=== T3 {2X, Y+Z, 2Z} ===
+== T3   sources rows [[2, 0, 0], [0, 1, 1], [0, 0, 2]]
+ G = [[g1, g2, g3], [g4, g5, g6], [g7, g8, g9]]  eliminated [g1, g5, g9]
+ d_X = -2*(g2*v2 + g3*v3)
+ d_Y = -g4*v1 - g6*v3
+ d_Z = -2*g7*v1 - g8*v2
+ m_X = 2*v1*(g4*g7*v1 + g4*g8*v2 + g6*g7*v3)
+ m_Y = 2*v2*(g2*g7*v1 + g2*g8*v2 + g3*g8*v3)
+ m_Z = 2*v3*(g2*g6*v2 + g3*g4*v1 + g3*g6*v3)
+F == 2 v1 v2 (3 g2 mX/(2 v1) - 2 g2 g6 g7 v3 - 2 g3 g4 v3): True
+=== Planar parents with sources {2X, X, Y} and {2Y, Y, 2X}: no Andronov-Hopf ===
+{2X,X,Y}: trace*x0*y0 = p1*w1*y0 - p3*w3*y0 + q3*w3*x0  det*x0*y0 = w1*w3*(p1*q3 - p3*q1)
+{2Y,Y,2X}: trace*x0*y0 = 2*p3*w3*y0 + q1*w1*x0 - q3*w3*x0  det*x0*y0 = -2*w1*w3*(p1*q3 - p3*q1)
+=== T1 {Z, 2Z, X+Y} ===
+== T1   sources rows [[0, 0, 1], [0, 0, 2], [1, 1, 0]]
+ G = [[g1, g2, g3], [g4, g5, g6], [g7, g8, g9]]  eliminated [g3, g6, g7]
+ d_X = -g1*v1 - g2*v2
+ d_Y = -g4*v1 - g5*v2
+ d_Z = g8*v2 - g9*v3
+ m_X = -v2*(g4*g8*v1 + g5*g8*v2 + g5*g9*v3)
+ m_Y = -v2*(g1*g8*v1 + g2*g8*v2 + g2*g9*v3)
+ m_Z = 0
+m_Z == 0: True

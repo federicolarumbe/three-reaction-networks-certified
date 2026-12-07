@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.pkl
+check_*.json
+hopf332_T*.json
+*.rechecked.json

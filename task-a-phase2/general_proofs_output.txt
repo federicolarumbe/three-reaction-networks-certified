@@ -1,0 +1,15 @@
+=== Case 10 ===
+div(BF)/B == g(u)/u with g = -(m/a)u^3 + m u^2 + m a u - c3: True
+g'(u) factors as (-a + u)*(a + 3*u)*(-c1 + r)/a  -> max on u>0 at u=a when m>0; g(a) = a**2*(c1 - r) - c3
+B=1/u: div(BF)/B = -(-c1*u**2 + c3 + r*u**2)/u
+=== Case 9 ===
+div(BF)/B == N(u)/(u-c3) with N = -(c1/u*) u [(u-u*)^2 + u*(2c3-u*)] - r (u-c3)(u-d3): True
+=== Rules R1 and R2 (any coefficients) ===
+case 9 B=1/(uv):    div(BF)/B * B = c1/v - c3/u**2 - d1*r*u/v**2
+case 9 B=1/(u^2 v): div(BF)/B * B = -c2/u**2 - 2*c3/u**3 - d1*r/v**2
+case 10 B=1/(uv):    div(BF)/B * B = c1/v - c3/(u**2*v) - d1*r*u/v**2 - d3*r/(u*v**2)
+case 10 B=1/(u^2 v): div(BF)/B * B = -c2/u**2 - 2*c3/(u**3*v) - d1*r/v**2 - d3*r/(u**2*v**2)
+=== Case 9 with c2=d2=-1: Jacobian at the equilibrium (r factored out of row 2) ===
+det = c1*u**2*(c3 - d3)/(-c3 + u)   J11 = c1*u*(-2*c3 + u)/(-c3 + u)   J22/r = d3 - u
+=== Case 9 with c2=-1, d3=-1, d2>=1, c3=0: equilibrium and diagonal ===
+J11 = c1**2/(c1*d2 + d1)   J22/r = -d1/(c1*d2 + d1)
