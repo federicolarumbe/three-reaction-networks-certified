@@ -111,9 +111,11 @@ The scripts are as they were run, except for these edits so they run from a fres
 
 ## License
 
-Suggested: MIT for the code (see `LICENSE`) and CC BY 4.0 for the notes, certificates and
-data. [To be confirmed by the author before publication.]
+The code is released under the MIT License (see `LICENSE`). The notes in `notes/`, the
+certificates and the data files are released under the Creative Commons Attribution 4.0
+International License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
 
 ## How to cite
 
-[Citation and DOI to be added, for example from a Zenodo archive of this repository.]
+Please cite the repository, https://github.com/federicolarumbe/three-reaction-networks-certified,
+and the relevant note in `notes/`.
